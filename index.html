@@ -276,23 +276,7 @@ body:before{content:"";position:fixed;inset:0;z-index:7;pointer-events:none;opac
 @media(max-width:700px){.hud-track-trigger{display:inline-flex;padding:8px 9px;font-size:9px}.track-card{padding:22px}.track-card h2{font-size:28px}}@media(prefers-reduced-motion:reduce){.hud-top:before,.hero-copy>*,.heroimg,.hud-dock{animation:none!important}.hud-brand .mark,.hud-actions a:after{transition:none!important}}
 
 
-/* Hidden two-finger trackpad Easter egg */
-.secret-easter-screen{position:fixed;inset:0;z-index:1000;display:none;overflow:auto;padding:clamp(22px,5vw,60px);background:#1e1e1e;color:#d4d4d4;font:14px/1.7 "Space Mono",monospace}
-.secret-easter-screen.visible{display:block;animation:secretFade .25s ease}
-.secret-easter-screen .secret-comment{color:#6a9955}
-.secret-easter-screen .secret-tag{color:#569cd6}
-.secret-easter-screen .secret-string{color:#ce9178}
-.secret-easter-screen pre{white-space:pre-wrap;overflow-wrap:anywhere}
-.secret-demo-screen{position:fixed;inset:0;z-index:1001;display:none;place-items:center;padding:24px;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;text-align:center}
-.secret-demo-screen.visible{display:grid;animation:secretFade .35s ease}
-.secret-demo-card{width:min(460px,100%);padding:38px 28px;background:#fff;color:#292929;border-radius:16px;box-shadow:0 18px 55px #0003}
-.secret-demo-card h2{font:600 34px "Cormorant Garamond",Georgia,serif;margin:0 0 12px}
-.secret-demo-card p{font-size:14px}
-.secret-demo-card button{margin-top:14px;padding:11px 20px;border:0;border-radius:7px;background:#8c3b2b;color:white;font-weight:700}
-@keyframes secretFade{from{opacity:0}to{opacity:1}}
-@media(prefers-reduced-motion:reduce){.secret-easter-screen,.secret-demo-screen{animation:none}}
-
-.secret-buttons-only{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.secret-buttons-only button{border:1px solid #b8864b;background:#faf6f0;color:#231815;padding:16px 26px;border-radius:999px;font:700 12px "Space Mono",monospace;letter-spacing:.12em;cursor:pointer}.secret-buttons-only button:hover{background:#8c3b2b;color:#fff;transform:translateY(-2px)}.secret-source-screen pre{white-space:pre-wrap}</style></head><body>
+</style></head><body>
 <header class="hud-top"><a class="brand hud-brand" href="#"><span class="mark">AZ</span><span><strong>AZIZI FAMILY KITCHEN</strong><small>TRADITION · FLAVOR · FAMILY</small></span></a><div class="hud-open"><i></i><span>ORDERING OPEN</span><b>·</b><span>PICKUP &amp; DELIVERY</span></div><nav class="hud-actions"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a><button class="hud-track-trigger" id="openTracker" type="button">Track order</button><button class="cartbtn" id="openCart">Order Online <span id="count">0</span></button></nav></header>
 <main><div class="hero wrap" id="home"><div class="hero-copy"><div class="eyebrow">AFGHAN CUISINE · MADE WITH CARE</div><h1>A taste of <em>home,</em><br>made to be shared.</h1><p>From fragrant Kabuli pulao to handmade mantu and freshly grilled kebabs, discover the comfort and generous flavor of Afghan cooking.</p><div class="actions"><a class="primary" href="#menu">Explore the menu <span>↗</span></a><button class="secondary" id="heroCart">Start your order</button></div><div class="hero-note"><span>✦</span> FAMILY ROOTED · FRESHLY PREPARED · FULL OF FLAVOR</div></div><div class="heroimg"><img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/kabuli_pulao_afghan_dish.jpg" alt="Close-up of Afghan Kabuli pulao with lamb, carrots and raisins"><div class="hero-tag"><span>HOUSE FAVORITE</span><b>KABULI PULAO</b></div><div class="photo-index">AZFK / 01</div></div></div>
 <div class="marquee"><div>AZIZI FAMILY KITCHEN ✦ KABULI PULAO ✦ HANDMADE MANTU ✦ FRESH NAAN ✦ A TASTE OF HOME ✦ AZIZI FAMILY KITCHEN ✦ KABULI PULAO ✦ HANDMADE MANTU ✦ FRESH NAAN ✦ A TASTE OF HOME ✦</div></div>
@@ -377,16 +361,5 @@ async function checkOrderStatus(){
 $("#openTracker").addEventListener("click",openTracker);$("#closeTracker").addEventListener("click",closeTracker);
 $("#trackScrim").addEventListener("click",e=>{if(e.target.id==="trackScrim")closeTracker();});
 $("#trackForm").addEventListener("submit",e=>{e.preventDefault();if(trackingTimer)clearInterval(trackingTimer);checkOrderStatus();trackingTimer=setInterval(checkOrderStatus,15000);});
-
-/* Two-finger trackpad tap opens the separate source-style page. */
-(()=>{
- let activated=false;
- document.addEventListener("contextmenu",event=>{
-   if(activated)return;
-   event.preventDefault();
-   activated=true;
-   window.location.href="/source.html";
- });
-})();;
 
 </script></body></html>
