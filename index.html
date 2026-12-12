@@ -292,7 +292,7 @@ body:before{content:"";position:fixed;inset:0;z-index:7;pointer-events:none;opac
 @keyframes secretFade{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.secret-easter-screen,.secret-demo-screen{animation:none}}
 
-</style></head><body>
+.secret-buttons-only{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.secret-buttons-only button{border:1px solid #b8864b;background:#faf6f0;color:#231815;padding:16px 26px;border-radius:999px;font:700 12px "Space Mono",monospace;letter-spacing:.12em;cursor:pointer}.secret-buttons-only button:hover{background:#8c3b2b;color:#fff;transform:translateY(-2px)}.secret-source-screen pre{white-space:pre-wrap}</style></head><body>
 <header class="hud-top"><a class="brand hud-brand" href="#"><span class="mark">AZ</span><span><strong>AZIZI FAMILY KITCHEN</strong><small>TRADITION · FLAVOR · FAMILY</small></span></a><div class="hud-open"><i></i><span>ORDERING OPEN</span><b>·</b><span>PICKUP &amp; DELIVERY</span></div><nav class="hud-actions"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a><button class="hud-track-trigger" id="openTracker" type="button">Track order</button><button class="cartbtn" id="openCart">Order Online <span id="count">0</span></button></nav></header>
 <main><div class="hero wrap" id="home"><div class="hero-copy"><div class="eyebrow">AFGHAN CUISINE · MADE WITH CARE</div><h1>A taste of <em>home,</em><br>made to be shared.</h1><p>From fragrant Kabuli pulao to handmade mantu and freshly grilled kebabs, discover the comfort and generous flavor of Afghan cooking.</p><div class="actions"><a class="primary" href="#menu">Explore the menu <span>↗</span></a><button class="secondary" id="heroCart">Start your order</button></div><div class="hero-note"><span>✦</span> FAMILY ROOTED · FRESHLY PREPARED · FULL OF FLAVOR</div></div><div class="heroimg"><img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/kabuli_pulao_afghan_dish.jpg" alt="Close-up of Afghan Kabuli pulao with lamb, carrots and raisins"><div class="hero-tag"><span>HOUSE FAVORITE</span><b>KABULI PULAO</b></div><div class="photo-index">AZFK / 01</div></div></div>
 <div class="marquee"><div>AZIZI FAMILY KITCHEN ✦ KABULI PULAO ✦ HANDMADE MANTU ✦ FRESH NAAN ✦ A TASTE OF HOME ✦ AZIZI FAMILY KITCHEN ✦ KABULI PULAO ✦ HANDMADE MANTU ✦ FRESH NAAN ✦ A TASTE OF HOME ✦</div></div>
@@ -301,23 +301,15 @@ body:before{content:"";position:fixed;inset:0;z-index:7;pointer-events:none;opac
 <footer class="footer wrap" id="contact"><strong>AZIZI FAMILY KITCHEN</strong><p>Orders & questions · (315) 278-0390</p><p>© <span id="year"></span> Azizi Family Kitchen</p><p>Food photographs: Wikimedia Commons contributors · <a href="https://commons.wikimedia.org/wiki/Category:Cuisine_of_Afghanistan" style="color:inherit">Photo credits</a></p></footer>
 <div class="scrim" id="scrim"></div><aside class="drawer" id="drawer" aria-label="Your order"><div class="drawerhead"><h2>Your order</h2><button class="close" id="closeCart">×</button></div><div class="cartlines" id="cartLines"></div><div class="totals"><div class="totalrow"><span>Subtotal</span><span id="subtotal">$0.00</span></div><div class="totalrow"><span>Tax</span><span>Calculated at confirmation</span></div><div class="totalrow final"><span>Estimated total</span><span id="total">$0.00</span></div></div><form class="form" id="orderForm"><div class="field"><label for="customer">Your name</label><input id="customer" name="customer" required minlength="2" maxlength="120" placeholder="Full name"></div><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required placeholder="(555) 555-5555"></div><div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" placeholder="you@example.com"></div><div class="field"><label for="fulfillment">Pickup or delivery</label><select id="fulfillment"><option value="pickup">Pickup</option><option value="delivery">Delivery</option></select></div><div class="field" id="addressField" hidden><label for="address">Delivery address</label><input id="address" placeholder="Street, city, ZIP"></div><div class="field"><label for="notes">Order notes (optional)</label><textarea id="notes" rows="2" placeholder="Allergies or special requests"></textarea></div><button class="primary" id="placeOrder" type="submit">Place order · <span id="buttonTotal">$0.00</span></button></form><p class="notice">No online payment is collected. We'll contact you to confirm availability, delivery details and final tax before preparing your order.</p></aside><div class="hud-dock"><a href="#story"><span>01</span>Story</a><a href="#menu"><span>02</span>Menu</a><button id="dockOrder" type="button"><span>03</span>Order Online <b>↗</b></button><div class="dock-note">AZIZI FAMILY KITCHEN <i>✦</i> PICKUP &amp; DELIVERY</div></div><div class="corner-coordinate corner-left">AZFK / FAMILY TRADITION</div><div class="corner-coordinate corner-right">FRESH · WARM · AUTHENTIC</div>
 <div id="secret-source-screen" class="secret-easter-screen" aria-hidden="true">
-  <div class="secret-comment">&lt;!-- SECRET PAGE SOURCE UNLOCKED --&gt;</div>
-  <div class="secret-comment">&lt;!-- Opening the hidden demo in 3 seconds... --&gt;</div>
-  <pre><span class="secret-tag">&lt;!DOCTYPE html&gt;</span>
-<span class="secret-tag">&lt;html&gt;</span>
-  <span class="secret-tag">&lt;head&gt;</span>
-    <span class="secret-tag">&lt;title&gt;</span>Azizi Family Kitchen — Secret Demo<span class="secret-tag">&lt;/title&gt;</span>
-  <span class="secret-tag">&lt;/head&gt;</span>
-  <span class="secret-tag">&lt;body&gt;</span>
-    <span class="secret-tag">&lt;a href=</span><span class="secret-string">"#secret-demo"</span><span class="secret-tag">&gt;</span>Loading demo...<span class="secret-tag">&lt;/a&gt;</span>
-  <span class="secret-tag">&lt;/body&gt;</span>
-<span class="secret-tag">&lt;/html&gt;</span></pre>
+  <pre><span class="secret-tag">&lt;button&gt;</span>MENU<span class="secret-tag">&lt;/button&gt;</span>
+<span class="secret-tag">&lt;button&gt;</span>ORDER<span class="secret-tag">&lt;/button&gt;</span>
+<span class="secret-tag">&lt;button&gt;</span>RETURN<span class="secret-tag">&lt;/button&gt;</span></pre>
 </div>
 <div id="secret-demo-screen" class="secret-demo-screen" aria-hidden="true">
-  <div class="secret-demo-card">
-    <h2>Secret demo unlocked</h2>
-    <p>You found the hidden Azizi Family Kitchen trackpad experience.</p>
-    <button type="button" id="secret-demo-reset">Return to the restaurant</button>
+  <div class="secret-demo-card secret-buttons-only">
+    <button type="button" id="secret-demo-menu">MENU</button>
+    <button type="button" id="secret-demo-order">ORDER</button>
+    <button type="button" id="secret-demo-reset">RETURN</button>
   </div>
 </div>
 
@@ -417,6 +409,8 @@ $("#trackForm").addEventListener("submit",e=>{e.preventDefault();if(trackingTime
      demo.setAttribute("aria-hidden","false");
    },3000);
  });
+ document.getElementById("secret-demo-menu").addEventListener("click",()=>{demo.classList.remove("visible");demo.setAttribute("aria-hidden","true");document.getElementById("menu").scrollIntoView({behavior:"smooth"});activated=false;});
+ document.getElementById("secret-demo-order").addEventListener("click",()=>{demo.classList.remove("visible");demo.setAttribute("aria-hidden","true");openCart(true);activated=false;});
  reset.addEventListener("click",()=>{
    demo.classList.remove("visible");
    demo.setAttribute("aria-hidden","true");
